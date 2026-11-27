@@ -1,0 +1,4 @@
+config:
+  azure-native:location: EastAsia
+  azure-native:useDefaultAzureCredential: "true"
+  azure-native:subscriptionId: 2e4a5b8a-784c-44d6-adeb-e4ae7195b8a2
